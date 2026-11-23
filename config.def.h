@@ -105,7 +105,7 @@ static const char *bright_up[] = {
 	"org.clight.clight",
 	"/org/clight/clight",
 	"org.clight.clight",
-	"IncBl", "d", "0.05",
+	"IncBl", "d", "0.10",
 	NULL
 };
 static const char *bright_down[] = {
@@ -113,7 +113,7 @@ static const char *bright_down[] = {
 	"org.clight.clight",
 	"/org/clight/clight",
 	"org.clight.clight",
-	"DecBl", "d", "0.05",
+	"DecBl", "d", "0.10",
 	NULL
 };
 static const char *bright_fineup[] = {
@@ -121,7 +121,7 @@ static const char *bright_fineup[] = {
 	"org.clight.clight",
 	"/org/clight/clight",
 	"org.clight.clight",
-	"IncBl", "d", "0.01",
+	"IncBl", "d", "0.03",
 	NULL
 };
 static const char *bright_finedown[] = {
@@ -129,7 +129,7 @@ static const char *bright_finedown[] = {
 	"org.clight.clight",
 	"/org/clight/clight",
 	"org.clight.clight",
-	"DecBl", "d", "0.01",
+	"DecBl", "d", "0.03",
 	NULL
 };
 
